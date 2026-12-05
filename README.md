@@ -4,7 +4,7 @@ I'm Daivya, here's some info about me;
 -  I'm currently working on: static binary analysis tooling
 -  I'm currently learning: RTOS (FreeRTOS), embedded Linux, and OS internals
 -  Languages & tools: C, C++, Python
--  Ask me about: embedded systems, firmware, systems programming
+-  Ask me about: embedded systems, firmware
 -  Reach me at: daivyapatel220@gmail.com
 ---
 
