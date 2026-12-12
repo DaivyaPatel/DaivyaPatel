@@ -10,14 +10,17 @@ I'm Daivya, here's some info about me;
 
 ### Featured Projects
 
-**AXIOM - Lock-Free Order Matching Engine**
-- High-performance C++20 matching engine built from scratch - custom lock-free SPSC ring buffer (std::atomic, no mutexes), cache-line-aware design, and price-time priority order book. Benchmarked at 8.2M+ orders/sec, ~122 ns average latency. Includes a chaos-theory-driven market simulator (Lorenz attractor + RK4 integration) and a FIX 4.2 protocol gateway.
+**Delta_OTA — Fault-Tolerant Delta OTA & Self-Healing Boot System**
+- Streaming differential firmware update and recovery architecture for ESP32/ESP32-S3 that reconstructs compact `SDELTA` patches within a ≤16 KB RAM budget. Combines a dual-sector ping-pong flash journal for power-loss-safe resumption, a custom 2nd-stage bootloader with 3-strike automatic rollback, and post-rollback coredump extraction with `addr2line` symbolication.
+
+**AXIOM — Lock-Free Order Matching Engine**
+- Low-latency C++20 Central Limit Order Book built around a custom cache-line-aligned, lock-free SPSC ring buffer (`std::atomic`, zero mutexes) and price-time priority matching, benchmarked at 8.2M+ orders/sec (~122 ns/order). Includes a Lorenz/RK4 chaos-driven market simulator, a FIX 4.2 protocol gateway, and a live WebSocket trade feed.
 
 **ELF Binary Analyzer**
-- Platform for static analysis of ELF binaries - entropy analysis, security mitigation checks, and symbol table inspection.
+- Python static analysis toolkit for 32-bit and 64-bit ELF executables, covering header and section parsing, symbol and relocation inspection, binary hardening checks (`checksec`), entropy profiling, and IOC extraction.
 
-**Satellite Frame Interpolation**
-- Deep learning model (RIFE-based architecture) for interpolating frames in satellite video footage.
+**STM32F407 Timer — Bare-Metal PWM Capture**
+- Register-level Embedded C firmware for STM32F407 TIM3 input capture to measure PWM frequency and duty cycle, paired with a Windows-native timer simulation model and unit test suite.
 
-**TrueSync + Silicon DNA**
-- Android SDK that predicts frame-pacing jitter and thermal instability ahead of time using an on-device LSTM, then intervenes via frame-rate and performance-hint APIs - reactive OEM game-boosters only respond after the fact, this predicts before it happens.
+**STM32F407 USART2 — Buffered Interrupt-Driven TX Driver**
+- Bare-metal Embedded C serial driver for STM32F407 USART2 featuring ring-buffered, interrupt-driven transmission and a host-native CMake test harness.
