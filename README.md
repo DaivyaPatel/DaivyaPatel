@@ -1,6 +1,6 @@
 I'm Daivya, here's some info about me;
 
--  Computer Science student, focused on embedded systems, firmware, and low-level programming
+-  Computer Science student, focused on embedded systems, firmware, and register-level programming
 -  I'm currently working on: Binary-level hardware behavior recovery and regression testing
 -  I'm currently learning: RTOS (FreeRTOS), embedded Linux, and OS internals
 -  Languages & tools: C, C++, Python
