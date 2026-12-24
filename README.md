@@ -16,7 +16,7 @@ I'm Daivya, here's some info about me;
 **ELF Binary Analyzer**
 - Analysis toolkit for 32-bit and 64-bit ELF executables, covering header and section parsing, symbol and relocation inspection, binary hardening checks (`checksec`), entropy profiling, and IOC extraction.
 
-**STM32F407 Timer - Bare-Metal PWM Capture**
+**STM32F407 Timer - PWM Capture**
 - Register-level Embedded C firmware for STM32F407 TIM3 input capture to measure PWM frequency and duty cycle, paired with a Windows-native timer simulation model and unit test suite.
 
 **STM32F407 USART2 - Buffered Interrupt-Driven TX Driver**
