@@ -9,12 +9,12 @@
 
 <br clear="right">
 
-## $\mathrm{Achievements}$
+## Achievements
 
 \- **BAH 2026, ISRO** : Won among ~15,000 teams with IFNet GC, a model we developed to reconstruct missing satellite imagery through frame interpolation<br>
 \- **MIT iQuHACK 2026 : Superquantum Challenge** - Placed 14th globally out of 60+ teams with Entangled Pentad, working on reducing T-gate counts across 11 quantum circuits
 
-## $\mathrm{Featured\ Projects}$
+## Projects
 
 \- [Firmware Observatory](https://github.com/DaivyaPatel/Firmware_Observatory) : Analyzes ARM Cortex-M firmware and tests for behavioral regressions using Ghidra, CMSIS-SVD, and Renode
 
@@ -28,7 +28,7 @@
 
 \- [AXIOM](https://github.com/DaivyaPatel/Axiom) : A C++20 order matching engine built around a lock-free SPSC ring buffer, benchmarked at 8.2M+ orders per second
 
-## $\mathrm{Technical\ Skills}$
+## Technical Skills
 
 \- **Languages:** C, C++, Python<br>
 \- **Embedded:** STM32F407, ESP32, CMSIS, ESP-IDF, interrupts and timers<br>
