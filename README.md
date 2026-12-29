@@ -9,10 +9,14 @@ $\mathrm{-\ Learning\ my\ way\ around\ FreeRTOS,}$ $\mathrm{embedded\ Linux,\ an
 
 <br clear="right">
 
+---
+
 ### $\Large\mathbf{Achievements}$
 
 $\mathrm{-\ }\mathbf{BAH\ 2026,\ ISRO}$ $\mathrm{:\ Won\ among\ {\sim}15{,}000\ teams\ with\ IFNet\ GC,}$ $\mathrm{a\ model\ we\ developed\ to\ reconstruct}$ $\mathrm{missing\ satellite\ imagery\ through}$ $\mathrm{frame\ interpolation}$<br>
 $\mathrm{-\ }\mathbf{MIT\ iQuHACK\ 2026\ ,\ Superquantum\ Challenge}$ $\mathrm{:\ Placed\ 14th\ globally\ out\ of\ 60{+}\ teams}$ $\mathrm{with\ Entangled\ Pentad,\ working\ on}$ $\mathrm{reducing\ T\text{-}gate\ counts\ across\ 11}$ $\mathrm{quantum\ circuits}$
+
+---
 
 ### $\Large\mathbf{Projects}$
 
@@ -27,6 +31,8 @@ $\mathrm{-\ }\mathbf{MIT\ iQuHACK\ 2026\ ,\ Superquantum\ Challenge}$ $\mathrm{:
 \- [ELF Binary Analyzer](https://github.com/DaivyaPatel/ELF-Binary-Analyzer) $\mathrm{:\ A\ static\ analysis\ tool\ for}$ $\mathrm{inspecting\ ELF\ binaries,\ their\ sections,}$ $\mathrm{symbols,\ relocations,\ and\ security}$ $\mathrm{mitigations}$
 
 \- [AXIOM](https://github.com/DaivyaPatel/Axiom) $\mathrm{:\ A\ C{+}{+}20\ order\ matching\ engine}$ $\mathrm{built\ around\ a\ lock\text{-}free\ SPSC\ ring}$ $\mathrm{buffer,\ benchmarked\ at\ 8.2M{+}}$ $\mathrm{orders\ per\ second}$
+
+---
 
 ### $\Large\mathbf{Technical\ Skills}$
 
