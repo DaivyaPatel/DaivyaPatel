@@ -1,5 +1,24 @@
-<samp>&gt;_ &nbsp; zyphorix@github: ~/profile</samp>
-
+<pre>
+                   -`
+                  .o+`              zyphorix@github
+                 `ooo/              -------------
+                `+oooo:             ~/profile
+               `+oooooo:
+               -+oooooo+:
+             `/:-:++oooo+:
+            `/++++/+++++++:
+           `/++++++++++++++:
+          `/+++ooooooooooooo/`
+         ./ooosssso++osssssso+`
+        .oossssso-````/ossssss+`
+       -osssssso.      :ssssssso.
+      :osssssss/        osssso+++.
+     /ossssssss/        +ssssooo/-
+   `/ossssso+/:-        -:/+osssso+-
+  `+sso+:-`                 `.-/+oso:
+ `++:.                           `-/+/
+ .`                                 `/
+</pre>
 <samp>I'm Daivya, here's some info about me;</samp>
 
 <ul>
