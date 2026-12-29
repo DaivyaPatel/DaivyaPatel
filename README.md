@@ -1,4 +1,4 @@
-<img align="left" src="./bonsai.png" width="145" alt="Bonsai" />
+<img align="right" src="./bonsai.png" width="145" alt="Bonsai" />
 
 ### <samp>I'm Daivya, here's some info about me;</samp>
 
@@ -10,7 +10,7 @@
 <li><samp>Ask me about: embedded systems, firmware</samp></li>
 </ul>
 
-<br clear="left">
+<br clear="right">
 
 ## <samp>Featured Projects</samp>
 
