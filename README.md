@@ -46,4 +46,4 @@
 
 <br>
 
-<samp>[0] main &nbsp; │ &nbsp; daivya@linux:~$ ▋ &nbsp; │ &nbsp; UTF-8 &nbsp; │ &nbsp; zsh</samp>
+<samp>[0] main &nbsp; │ &nbsp; zyphorix@gitihub:~$ ▋ &nbsp; │ &nbsp; UTF-8 &nbsp; │ &nbsp; zsh</samp>
