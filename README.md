@@ -20,7 +20,7 @@
 
 ## <samp>Featured Projects</samp>
 
-<samp><a href="https://github.com/DaivyaPatel/Firmware_Observatory"> Firmware Observatory</a> : Analyzes ARM Cortex-M firmware and tests for behavioral regressions using Ghidra, CMSIS-SVD, and Renode </samp>
+<samp> - <a href="https://github.com/DaivyaPatel/Firmware_Observatory"> Firmware Observatory</a> : Analyzes ARM Cortex-M firmware and tests for behavioral regressions using Ghidra, CMSIS-SVD, and Renode </samp>
 
 <samp> - <a href="https://github.com/DaivyaPatel/Delta_OTA"> Delta_OTA</a> : A delta firmware updater for ESP32 that runs within 16 KB of RAM, survives power interruptions, and automatically rolls back failed updates </samp>
 
