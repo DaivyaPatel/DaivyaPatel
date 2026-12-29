@@ -2,21 +2,21 @@
 
 ### <samp>hey, I'm Daivya, some info abt me;</samp>
 
-<ul>
-<li><samp>Computer Science student interested in embedded systems, firmware, and register-level programming </samp></li>
-<li><samp>Team Captain at DJS Phoenix, the official drone team of DJSCE, Mumbai </samp></li>
-<li><samp>Currently building a regression testing framework for ARM Cortex-M firmware </samp></li>
-<li><samp>Learning my way around FreeRTOS, embedded Linux, and OS internals </samp></li>
-</ul>
+<samp>
+- Computer Science student interested in embedded systems, firmware, and register-level programming<br>
+- Team Captain at DJS Phoenix, the official drone team of DJSCE, Mumbai<br>
+- Currently building a regression testing framework for ARM Cortex-M firmware<br>
+- Learning my way around FreeRTOS, embedded Linux, and OS internals
+</samp>
 
 <br clear="right">
 
 ## <samp>Achievements</samp>
 
-<ul>
-<li><samp><b>BAH 2026 - ISRO</b> - Won among ~15,000 teams with IFNet GC, a model we developed to reconstruct missing satellite imagery through frame interpolation </samp></li>
-<li><samp><b>MIT iQuHACK 2026 - Superquantum Challenge</b> - Placed 14th globally out of 60+ teams with Entangled Pentad, working on reducing T-gate counts across 11 quantum circuits </samp></li>
-</ul>
+<samp>
+- <b>BAH 2026 - ISRO</b> - Won among ~15,000 teams with IFNet GC, a model we developed to reconstruct missing satellite imagery through frame interpolation<br>
+- <b>MIT iQuHACK 2026 - Superquantum Challenge</b> - Placed 14th globally out of 60+ teams with Entangled Pentad, working on reducing T-gate counts across 11 quantum circuits
+</samp>
 
 ## <samp>Featured Projects</samp>
 
@@ -34,13 +34,13 @@
 
 ## <samp>Technical Skills</samp>
 
-<ul>
-<li><samp><b>Languages:</b> C, C++, Python</samp></li>
-<li><samp><b>Embedded:</b> STM32F407, ESP32, CMSIS, ESP-IDF, interrupts and timers</samp></li>
-<li><samp><b>Systems:</b> Lock-free data structures, ring buffers, cache optimization, low-latency programming</samp></li>
-<li><samp><b>Protocols:</b> UART/USART, MAVLink, FIX 4.2, WebSockets</samp></li>
-<li><samp><b>Tools:</b> CMake, CTest, GCC/MinGW, Git, Docker</samp></li>
-</ul>
+<samp>
+- <b>Languages:</b> C, C++, Python<br>
+- <b>Embedded:</b> STM32F407, ESP32, CMSIS, ESP-IDF, interrupts and timers<br>
+- <b>Systems:</b> Lock-free data structures, ring buffers, cache optimization, low-latency programming<br>
+- <b>Protocols:</b> UART/USART, MAVLink, FIX 4.2, WebSockets<br>
+- <b>Tools:</b> CMake, CTest, GCC/MinGW, Git, Docker
+</samp>
 
 ---
 
