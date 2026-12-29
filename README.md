@@ -1,12 +1,4 @@
-<table>
-<tr>
-<td>
-
 <samp>&gt;_ &nbsp; zyphorix@github: ~/profile</samp>
-</td>
-</tr>
-<tr>
-<td>
 
 <br>
 
@@ -56,13 +48,4 @@
 
 <br>
 
-</td>
-</tr>
-<tr>
-<td>
-
 <samp>[0] main &nbsp; │ &nbsp; daivya@linux:~$ ▋ &nbsp; │ &nbsp; UTF-8 &nbsp; │ &nbsp; zsh</samp>
-
-</td>
-</tr>
-</table>
