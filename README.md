@@ -9,6 +9,8 @@ $\mathrm{-\ Learning\ my\ way\ around\ FreeRTOS,}$ $\mathrm{embedded\ Linux,\ an
 
 <br clear="right">
 
+---
+
 ### $\Large\mathbf{Achievements}$
 
 $\mathrm{-\ }\mathbf{BAH\ 2026,\ ISRO}$ $\mathrm{:\ Won\ among\ {\sim}15{,}000\ teams\ with\ IFNet\ GC,}$ $\mathrm{a\ model\ we\ developed\ to\ reconstruct}$ $\mathrm{missing\ satellite\ imagery\ through}$ $\mathrm{frame\ interpolation}$<br>
