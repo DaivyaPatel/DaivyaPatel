@@ -1,4 +1,4 @@
-<img align="right" src="./bonsai.png" width="145" alt="Bonsai" />
+<img align="right" src="./bonsai.png" width="165" alt="Bonsai" />
 
 ### <samp>I'm Daivya, here's some info about me;</samp>
 
