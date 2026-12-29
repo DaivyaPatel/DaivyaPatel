@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&	color=0:111111,100:252525&height=150&text=Daivya%20Patel&fontSize=40&fontColor=E6EDF3&fontAlignY=42&desc=Embedded%20Systems%20%20%20/%20%20%20Firmware%20%20%20/%20%20%20Systems%20Programming&descSize=14&descAlignY=67&descColor=8B949E" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:252525&height=150&text=Daivya%20Patel&fontSize=40&fontColor=E6EDF3&fontAlignY=42&desc=Embedded%20Systems%20%20%20/%20%20%20Firmware%20%20%20/%20%20%20Systems%20Programming&descSize=14&descAlignY=67&descColor=8B949E" />
 </div>
 
 <br>
