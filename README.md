@@ -1,5 +1,3 @@
-<samp>&gt;_ &nbsp; zyphorix@github: ~/profile</samp>
-
 <samp>I'm Daivya, here's some info about me;</samp>
 
 <ul>
