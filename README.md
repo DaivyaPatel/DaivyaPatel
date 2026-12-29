@@ -1,9 +1,9 @@
-### 01 &nbsp; / &nbsp; Overview
+### &nbsp; / &nbsp; Overview
 
 Computer Science student interested in firmware, computer architecture
 and register-level programming.
 
-| | |
+
 | :--- | :--- |
 | `RESEARCH` | Binary-level hardware behavior recovery and regression testing |
 | `EXPLORING` | FreeRTOS, embedded Linux, OS internals |
@@ -11,11 +11,11 @@ and register-level programming.
 
 <br>
 
-### 02 &nbsp; / &nbsp; Engineering Projects
+### &nbsp; / &nbsp; Engineering Projects
 
 ---
 
-#### `01` &nbsp; [Delta_OTA](https://github.com/DaivyaPatel/Delta_OTA)
+####  &nbsp; [Delta_OTA](https://github.com/DaivyaPatel/Delta_OTA)
 
 <sub>ESP32 / ESP32-S3 &nbsp; · &nbsp; BOOTLOADERS &nbsp; · &nbsp; FAULT TOLERANCE</sub>
 
@@ -28,7 +28,7 @@ symbolication.
 
 ---
 
-#### `02` &nbsp; [ELF Binary Analyzer](https://github.com/DaivyaPatel/ELF-Binary-Analyzer)
+####  &nbsp; [ELF Binary Analyzer](https://github.com/DaivyaPatel/ELF-Binary-Analyzer)
 
 <sub>ELF32 / ELF64 &nbsp; · &nbsp; STATIC ANALYSIS &nbsp; · &nbsp; BINARY INTERNALS</sub>
 
@@ -38,7 +38,7 @@ checks (`checksec`), entropy profiling, and IOC extraction.
 
 ---
 
-#### `03` &nbsp; [STM32F407 Timer](https://github.com/DaivyaPatel/STM32F407_Timer)
+####  &nbsp; [STM32F407 Timer](https://github.com/DaivyaPatel/STM32F407_Timer)
 
 <sub>ARM CORTEX-M4 &nbsp; · &nbsp; TIM3 &nbsp; · &nbsp; PWM CAPTURE</sub>
 
@@ -48,7 +48,7 @@ timer simulation model and unit test suite.
 
 ---
 
-#### `04` &nbsp; [STM32F407 USART2](https://github.com/DaivyaPatel/-USART2-buffered-transmit-driver)
+####  &nbsp; [STM32F407 USART2](https://github.com/DaivyaPatel/-USART2-buffered-transmit-driver)
 
 <sub>ARM CORTEX-M4 &nbsp; · &nbsp; INTERRUPTS &nbsp; · &nbsp; SERIAL COMMUNICATION</sub>
 
@@ -57,7 +57,7 @@ interrupt-driven transmission and a host-native CMake test harness.
 
 ---
 
-#### `05` &nbsp; [AXIOM](https://github.com/DaivyaPatel/Axiom)
+####  &nbsp; [AXIOM](https://github.com/DaivyaPatel/Axiom)
 
 <sub>C++20 &nbsp; · &nbsp; LOCK-FREE CONCURRENCY &nbsp; · &nbsp; LOW LATENCY</sub>
 
