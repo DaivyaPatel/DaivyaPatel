@@ -1,68 +1,26 @@
-### &nbsp; / &nbsp; Overview
+I'm Daivya, here's some info about me;
 
-Computer Science student interested in firmware, computer architecture
-and register-level programming.
-
-
-| :--- | :--- |
-| `RESEARCH` | Binary-level hardware behavior recovery and regression testing |
-| `EXPLORING` | FreeRTOS, embedded Linux, OS internals |
-| `LANGUAGES` | C, C++, Python |
-
-<br>
-
-### &nbsp; / &nbsp; Engineering Projects
-
+-  Computer Science student, focused on embedded systems, firmware, and register-level programming
+-  I'm currently working on: Binary-level hardware behavior recovery and regression testing
+-  I'm currently learning: RTOS (FreeRTOS), embedded Linux, and OS internals
+-  Languages & tools: C, C++, Python
+-  Ask me about: embedded systems, firmware
+-  Reach me at: daivyapatel220@gmail.com
 ---
 
-####  &nbsp; [Delta_OTA](https://github.com/DaivyaPatel/Delta_OTA)
+### Featured Projects
 
-<sub>ESP32 / ESP32-S3 &nbsp; · &nbsp; BOOTLOADERS &nbsp; · &nbsp; FAULT TOLERANCE</sub>
+**Delta_OTA - Fault-Tolerant Delta OTA & Self-Healing Boot System**
+- Streaming differential firmware update and recovery architecture for ESP32/ESP32-S3 that reconstructs compact `SDELTA` patches within a ≤16 KB RAM budget. Combines a dual-sector ping-pong flash journal for power-loss-safe resumption, a custom 2nd-stage bootloader with 3-strike automatic rollback, and post-rollback coredump extraction with `addr2line` symbolication.
 
-Streaming differential firmware update and recovery architecture that
-reconstructs compact `SDELTA` patches within a ≤16 KB RAM budget.
-Combines a dual-sector ping-pong flash journal for power-loss-safe
-resumption, a custom second-stage bootloader with three-strike automatic
-rollback, and post-rollback coredump extraction with `addr2line`
-symbolication.
+**ELF Binary Analyzer**
+- Analysis toolkit for 32-bit and 64-bit ELF executables, covering header and section parsing, symbol and relocation inspection, binary hardening checks (`checksec`), entropy profiling, and IOC extraction.
 
----
+**STM32F407 Timer - PWM Capture**
+- Register-level Embedded C firmware for STM32F407 TIM3 input capture to measure PWM frequency and duty cycle, paired with a Windows-native timer simulation model and unit test suite.
 
-####  &nbsp; [ELF Binary Analyzer](https://github.com/DaivyaPatel/ELF-Binary-Analyzer)
+**STM32F407 USART2 - Buffered Interrupt-Driven TX Driver**
+- Embedded C serial driver for STM32F407 USART2 featuring ring-buffered, interrupt-driven transmission and a host-native CMake test harness.
 
-<sub>ELF32 / ELF64 &nbsp; · &nbsp; STATIC ANALYSIS &nbsp; · &nbsp; BINARY INTERNALS</sub>
-
-Analysis toolkit for 32-bit and 64-bit ELF executables, covering header
-and section parsing, symbol and relocation inspection, binary hardening
-checks (`checksec`), entropy profiling, and IOC extraction.
-
----
-
-####  &nbsp; [STM32F407 Timer](https://github.com/DaivyaPatel/STM32F407_Timer)
-
-<sub>ARM CORTEX-M4 &nbsp; · &nbsp; TIM3 &nbsp; · &nbsp; PWM CAPTURE</sub>
-
-Register-level Embedded C firmware for STM32F407 TIM3 input capture
-to measure PWM frequency and duty cycle, paired with a Windows-native
-timer simulation model and unit test suite.
-
----
-
-####  &nbsp; [STM32F407 USART2](https://github.com/DaivyaPatel/-USART2-buffered-transmit-driver)
-
-<sub>ARM CORTEX-M4 &nbsp; · &nbsp; INTERRUPTS &nbsp; · &nbsp; SERIAL COMMUNICATION</sub>
-
-Embedded C serial driver for STM32F407 USART2 featuring ring-buffered,
-interrupt-driven transmission and a host-native CMake test harness.
-
----
-
-####  &nbsp; [AXIOM](https://github.com/DaivyaPatel/Axiom)
-
-<sub>C++20 &nbsp; · &nbsp; LOCK-FREE CONCURRENCY &nbsp; · &nbsp; LOW LATENCY</sub>
-
-Low-latency Central Limit Order Book built around a custom cache-line-aligned,
-lock-free SPSC ring buffer (`std::atomic`, zero mutexes) and price-time
-priority matching, benchmarked at 8.2M+ orders/sec (~122 ns/order).
-Includes a Lorenz/RK4 chaos-driven market simulator, a FIX 4.2
-protocol gateway, and a live WebSocket trade feed.
+**AXIOM - Lock-Free Order Matching Engine**
+- Low-latency C++20 Central Limit Order Book built around a custom cache-line-aligned, lock-free SPSC ring buffer (`std::atomic`, zero mutexes) and price-time priority matching, benchmarked at 8.2M+ orders/sec (~122 ns/order). Includes a Lorenz/RK4 chaos-driven market simulator, a FIX 4.2 protocol gateway, and a live WebSocket trade feed.
