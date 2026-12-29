@@ -8,12 +8,12 @@
 
 ## `$ whoami`
 
-- 🎓 Computer Science student, focused on **embedded systems, firmware, and register-level programming**
-- 🔭 I'm currently working on **Binary-level hardware behavior recovery and regression testing**
-- 🌱 I'm currently learning **RTOS (FreeRTOS), embedded Linux, and OS internals**
-- 💻 Languages & tools: **C, C++, Python**
-- 💬 Ask me about **embedded systems, firmware**
-- 📫 Reach me at: [daivyapatel220@gmail.com](mailto:daivyapatel220@gmail.com)
+-  Computer Science student, focused on **embedded systems, firmware, and register-level programming**
+-  I'm currently working on **Binary-level hardware behavior recovery and regression testing**
+-  I'm currently learning **RTOS (FreeRTOS), embedded Linux, and OS internals**
+-  Languages & tools: **C, C++, Python**
+-  Ask me about **embedded systems, firmware**
+-  Reach me at: [daivyapatel220@gmail.com](mailto:daivyapatel220@gmail.com)
 
 <br>
 
