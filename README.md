@@ -1,12 +1,12 @@
 <img align="right" src="./bonsai.png" width="125" alt="Bonsai" />
 
-### <samp>Hey, I'm Daivya.</samp>
+### <samp>Hey, I'm Daivya, some info abt me;</samp>
 
 <ul>
-<li><samp>Computer Science student interested in embedded systems, firmware, and register-level programming.</samp></li>
-<li><samp>Team Captain at DJS Phoenix, the official drone team of DJSCE, Mumbai.</samp></li>
-<li><samp>Currently building a regression testing framework for ARM Cortex-M firmware.</samp></li>
-<li><samp>Learning my way around FreeRTOS, embedded Linux, and OS internals.</samp></li>
+<li><samp>Computer Science student interested in embedded systems, firmware, and register-level programming </samp></li>
+<li><samp>Team Captain at DJS Phoenix, the official drone team of DJSCE, Mumbai </samp></li>
+<li><samp>Currently building a regression testing framework for ARM Cortex-M firmware </samp></li>
+<li><samp>Learning my way around FreeRTOS, embedded Linux, and OS internals </samp></li>
 </ul>
 
 <br clear="right">
