@@ -27,11 +27,8 @@
 
 ## <samp>Featured Projects</samp>
 
-### <samp><a href="https://github.com/DaivyaPatel/Firmware_Observatory">Firmware Observatory</a></samp>
+### <samp><a href="https://github.com/DaivyaPatel/Firmware_Observatory">Firmware Observatory</a></samp> - <samp>Analyzes ARM Cortex-M firmware and tests for behavioral regressions using Ghidra, CMSIS-SVD, and Renode.</samp>
 
-<ul>
-<li><samp>Analyzes ARM Cortex-M firmware and tests for behavioral regressions using Ghidra, CMSIS-SVD, and Renode.</samp></li>
-</ul>
 
 ### <samp><a href="https://github.com/DaivyaPatel/Delta_OTA">Delta_OTA</a></samp>
 
