@@ -2,8 +2,7 @@
 <tr>
 <td>
 
-🔴 🟡 🟢 &nbsp;&nbsp;&nbsp;&nbsp; <samp>daivya@linux — ~/profile — zsh</samp>
-
+<samp>&gt;_ &nbsp; zyphorix@github: ~/profile</samp>
 </td>
 </tr>
 <tr>
