@@ -1,12 +1,12 @@
 <img align="right" src="./bonsai.png" width="125" alt="Bonsai" />
 
-### <samp>I'm Daivya, here's some info about me;</samp>
+### <samp>Hey, I'm Daivya.</samp>
 
 <ul>
-<li><samp>Computer Science student, learning embedded systems, firmware, and register-level programming</samp></li>
-<li><samp>Team Captain at DJS Phoenix, the official drone team of DJSCE, Mumbai</samp></li>
-<li><samp>I'm currently working on: Regression testing framework for ARM Cortex-M devices</samp></li>
-<li><samp>I'm currently learning: RTOS (FreeRTOS), embedded Linux, and OS internals</samp></li>
+<li><samp>Computer Science student interested in embedded systems, firmware, and register-level programming.</samp></li>
+<li><samp>Team Captain at DJS Phoenix, the official drone team of DJSCE, Mumbai.</samp></li>
+<li><samp>Currently building a regression testing framework for ARM Cortex-M firmware.</samp></li>
+<li><samp>Learning my way around FreeRTOS, embedded Linux, and OS internals.</samp></li>
 </ul>
 
 <br clear="right">
@@ -16,60 +16,60 @@
 ### <samp>Bharatiya Antariksh Hackathon 2026 - ISRO</samp>
 
 <ul>
-<li><samp><b>Winner among ~15,000 teams.</b> Designed IFNet GC, a gap-conditioned RIFE HDv3 variant for satellite frame interpolation, with an HDF5/NetCDF ingestion pipeline from NOAA's AWS S3. Validated reconstructed frames against ground truth using SSIM, PSNR, MSE, and FSIM.</samp></li>
+<li><samp>Won among ~15,000 teams with IFNet GC, a model we developed to reconstruct missing satellite imagery through frame interpolation.</samp></li>
 </ul>
 
 ### <samp>MIT iQuHACK 2026 - Superquantum Challenge</samp>
 
 <ul>
-<li><samp><b>Ranked 14th globally among 60+ teams</b> with Team Entangled Pentad. Compiled unitaries into Clifford+T sequences, minimizing T-count across 11 circuits using Exact Synthesis, Nearest Clifford Search, and Solovay–Kitaev.</samp></li>
+<li><samp>Placed 14th globally out of 60+ teams with Entangled Pentad, working on reducing T-gate counts across 11 quantum circuits.</samp></li>
 </ul>
 
 ## <samp>Featured Projects</samp>
 
-### <samp><a href="https://github.com/DaivyaPatel/Firmware_Observatory">Firmware Observatory</a> - Firmware Analysis & Regression Testing</samp>
+### <samp><a href="https://github.com/DaivyaPatel/Firmware_Observatory">Firmware Observatory</a></samp>
 
 <ul>
-<li><samp>A firmware analysis and regression testing framework for ARM Cortex-M devices, combining Ghidra disassembly, CMSIS-SVD peripheral descriptions, and Renode emulation to investigate hardware interactions and recover firmware behavior at the binary level.</samp></li>
+<li><samp>Analyzes ARM Cortex-M firmware and tests for behavioral regressions using Ghidra, CMSIS-SVD, and Renode.</samp></li>
 </ul>
 
-### <samp><a href="https://github.com/DaivyaPatel/Delta_OTA">Delta_OTA</a> - Fault-Tolerant Delta OTA & Self-Healing Boot System</samp>
+### <samp><a href="https://github.com/DaivyaPatel/Delta_OTA">Delta_OTA</a></samp>
 
 <ul>
-<li><samp>Streaming differential firmware update and recovery architecture for ESP32/ESP32-S3 that reconstructs compact SDELTA patches within a ≤16 KB RAM budget, reducing update sizes by 90–99%. Combines a dual-sector CRC32 flash journal for power-loss-safe resumption, a custom second-stage bootloader with 3-strike automatic rollback, and post-rollback coredump extraction with addr2line symbolication.</samp></li>
+<li><samp>A delta firmware updater for ESP32 that runs within 16 KB of RAM, survives power interruptions, and automatically rolls back failed updates.</samp></li>
 </ul>
 
-### <samp><a href="https://github.com/DaivyaPatel/USART2-buffered-transmit-driver">STM32F407 USART2</a> - Buffered Interrupt-Driven TX Driver</samp>
+### <samp><a href="https://github.com/DaivyaPatel/USART2-buffered-transmit-driver">STM32F407 USART2</a></samp>
 
 <ul>
-<li><samp>Register-level USART2 driver in Embedded C featuring ring-buffered, interrupt-driven transmission, caller-supplied PCLK1 baud-divider configuration, and a host-native CMake test suite.</samp></li>
+<li><samp>A register-level USART2 driver written in C, with interrupt-driven transmission, a ring buffer, and a native CMake test suite.</samp></li>
 </ul>
 
-### <samp><a href="https://github.com/DaivyaPatel/STM32F407_Timer">STM32F407 Timer</a> - PWM Input Capture</samp>
+### <samp><a href="https://github.com/DaivyaPatel/STM32F407_Timer">STM32F407 Timer</a></samp>
 
 <ul>
-<li><samp>Bare-metal C firmware for measuring PWM frequency and duty cycle through TIM3 input capture. Handles ISR edge pairing, timer rollover, and overcapture recovery, validated using a Windows-native timer simulation model with 23 CTest scenarios.</samp></li>
+<li><samp>Measures PWM frequency and duty cycle using TIM3 input capture, tested against a software timer model across 23 scenarios.</samp></li>
 </ul>
 
 ### <samp><a href="https://github.com/DaivyaPatel/ELF-Binary-Analyzer">ELF Binary Analyzer</a></samp>
 
 <ul>
-<li><samp>Static analysis toolkit for 32-bit and 64-bit ELF executables, covering header and section parsing, symbol and relocation inspection, binary hardening checks (NX, PIE, RELRO, stack canaries), per-section entropy profiling, and IOC extraction.</samp></li>
+<li><samp>A static analysis tool for inspecting ELF binaries, their sections, symbols, relocations, and security mitigations.</samp></li>
 </ul>
 
-### <samp><a href="https://github.com/DaivyaPatel/Axiom">AXIOM</a> - Lock-Free Order Matching Engine</samp>
+### <samp><a href="https://github.com/DaivyaPatel/Axiom">AXIOM</a></samp>
 
 <ul>
-<li><samp>Low-latency C++20 Central Limit Order Book built around a custom cache-line-aligned, lock-free SPSC ring buffer (std::atomic, zero mutexes) and price-time priority matching, benchmarked at 8.2M+ orders/sec (~122 ns/order). Includes a Lorenz/RK4 chaos-driven market simulator, a FIX 4.2 protocol gateway, and a live WebSocket trade feed.</samp></li>
+<li><samp>A C++20 order matching engine built around a lock-free SPSC ring buffer, benchmarked at 8.2M+ orders per second.</samp></li>
 </ul>
 
 ## <samp>Technical Skills</samp>
 
 <ul>
 <li><samp><b>Languages:</b> C, C++, Python</samp></li>
-<li><samp><b>Embedded:</b> CMSIS, STM32F407, ESP32, ESP-IDF, ISR and timer design</samp></li>
-<li><samp><b>Systems:</b> Lock-free data structures, SPSC ring buffers, cache-line optimization, low-latency design</samp></li>
-<li><samp><b>Protocols & Networking:</b> UART/USART, MAVLink, FIX 4.2, WebSockets</samp></li>
+<li><samp><b>Embedded:</b> STM32F407, ESP32, CMSIS, ESP-IDF, interrupts and timers</samp></li>
+<li><samp><b>Systems:</b> Lock-free data structures, ring buffers, cache optimization, low-latency programming</samp></li>
+<li><samp><b>Protocols:</b> UART/USART, MAVLink, FIX 4.2, WebSockets</samp></li>
 <li><samp><b>Tools:</b> CMake, CTest, GCC/MinGW, Git, Docker</samp></li>
 </ul>
 
