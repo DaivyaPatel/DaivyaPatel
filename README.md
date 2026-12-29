@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:114B5F,100:00B4D8&height=200&section=header&text=Daivya%20Patel&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Embedded%20Systems%20%7C%20Firmware%20%7C%20Systems%20Programming&descSize=16&descAlignY=60" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=600&lines=From+registers+to+real-world+systems.;Building+firmware+close+to+the+metal.;Exploring+the+boundary+between+hardware+and+software." />
 
