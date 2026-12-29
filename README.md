@@ -1,6 +1,6 @@
 <img align="right" src="./bonsai.png" width="125" alt="Bonsai" />
 
-### <code>hey, I'm Daivya, some info abt me;</code>
+$\mathrm{hey,\ I'm\ Daivya,\ some\ info\ about\ me}$
 
 <code>
 - Computer Science student interested in embedded systems, firmware, and register-level programming<br>
