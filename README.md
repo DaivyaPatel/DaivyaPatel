@@ -19,7 +19,6 @@
 <li><samp>I'm currently learning: RTOS (FreeRTOS), embedded Linux, and OS internals</samp></li>
 <li><samp>Languages & tools: C, C++, Python</samp></li>
 <li><samp>Ask me about: embedded systems, firmware</samp></li>
-<li><samp>Reach me at: <a href="mailto:daivyapatel220@gmail.com">daivyapatel220@gmail.com</a></samp></li>
 </ul>
 
 ---
