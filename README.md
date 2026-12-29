@@ -24,3 +24,5 @@ I'm Daivya, here's some info about me;
 
 **AXIOM - Lock-Free Order Matching Engine**
 - Low-latency C++20 Central Limit Order Book built around a custom cache-line-aligned, lock-free SPSC ring buffer (`std::atomic`, zero mutexes) and price-time priority matching, benchmarked at 8.2M+ orders/sec (~122 ns/order). Includes a Lorenz/RK4 chaos-driven market simulator, a FIX 4.2 protocol gateway, and a live WebSocket trade feed.
+
+![Profile Views](https://komarev.com/ghpvc/?username=DaivyaPatel&label=Profile%20Views&color=blue&style=for-the-badge)
