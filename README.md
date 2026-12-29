@@ -14,13 +14,13 @@
 
 ## <samp>Achievements</samp>
 
-### <samp>Bharatiya Antariksh Hackathon 2026 — ISRO</samp>
+### <samp>Bharatiya Antariksh Hackathon 2026 - ISRO</samp>
 
 <ul>
 <li><samp><b>Winner among ~15,000 teams.</b> Designed IFNet GC, a gap-conditioned RIFE HDv3 variant for satellite frame interpolation, with an HDF5/NetCDF ingestion pipeline from NOAA's AWS S3. Validated reconstructed frames against ground truth using SSIM, PSNR, MSE, and FSIM.</samp></li>
 </ul>
 
-### <samp>MIT iQuHACK 2026 — Superquantum Challenge</samp>
+### <samp>MIT iQuHACK 2026 - Superquantum Challenge</samp>
 
 <ul>
 <li><samp><b>Ranked 14th globally among 60+ teams</b> with Team Entangled Pentad. Compiled unitaries into Clifford+T sequences, minimizing T-count across 11 circuits using Exact Synthesis, Nearest Clifford Search, and Solovay–Kitaev.</samp></li>
@@ -70,7 +70,7 @@
 <li><samp><b>Languages:</b> C, C++, Python</samp></li>
 <li><samp><b>Embedded:</b> CMSIS, STM32F407, ESP32, ESP-IDF, ISR and timer design</samp></li>
 <li><samp><b>Systems:</b> Lock-free data structures, SPSC ring buffers, cache-line optimization, low-latency design</samp></li>
-<li><samp><b>Protocols & Networking:</b> UART/USART, MAVLink, FIX 4.2, WebSockets, HTTPS</samp></li>
+<li><samp><b>Protocols & Networking:</b> UART/USART, MAVLink, FIX 4.2, WebSockets</samp></li>
 <li><samp><b>Tools:</b> CMake, CTest, GCC/MinGW, Git, Docker</samp></li>
 </ul>
 
