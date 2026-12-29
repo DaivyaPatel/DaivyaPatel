@@ -1,6 +1,6 @@
 <img align="right" src="./bonsai.png" width="125" alt="Bonsai" />
 
-# hey, I'm Daivya, some info abt me;
+### hey, I'm Daivya, some info abt me;
 
 \- Computer Science student interested in embedded systems, firmware, and register-level programming<br>
 \- Team Captain at DJS Phoenix, the official drone team of DJSCE, Mumbai<br>
