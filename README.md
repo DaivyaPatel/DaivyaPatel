@@ -1,47 +1,64 @@
-# Daivya Patel
-
-`C` &nbsp; `C++` &nbsp; `Python` &nbsp; `Linux` &nbsp; `ARM` &nbsp; `Embedded Systems`
-
-Computer Science student working on embedded systems, firmware, and
-register-level programming.
-
-Currently working on binary-level hardware behavior recovery and regression
-testing. Exploring FreeRTOS, embedded Linux, and OS internals.
-
-Mumbai, India &nbsp; / &nbsp; [Email](mailto:daivyapatel220@gmail.com) &nbsp; / &nbsp; [GitHub](https://github.com/DaivyaPatel)
+<p align="center">
+  <img src="./assets/workstation.gif" width="100%" />
+</p>
 
 <br>
 
-### Selected projects
+<samp>
+Computer Science student interested in firmware, computer architecture
+and register-level programming.
+<br><br>
+Currently working on binary-level hardware behavior recovery and
+regression testing. Exploring FreeRTOS, embedded Linux and OS internals.
+</samp>
 
-#### [Delta_OTA](https://github.com/DaivyaPatel/Delta_OTA) &nbsp; `C` `ESP32`
+<br><br>
 
-Fault-tolerant differential firmware updates for ESP32/ESP32-S3.
-Reconstructs compact `SDELTA` patches within a ≤16 KB RAM budget.
-Includes a dual-sector flash journal for power-loss recovery, a custom
-second-stage bootloader with automatic rollback, and post-rollback
-coredump symbolication using `addr2line`.
+### <samp>selected works</samp>
 
-#### [ELF Binary Analyzer](https://github.com/DaivyaPatel/ELF-Binary-Analyzer) &nbsp; `ELF` `Linux`
+---
 
-Analysis toolkit for 32-bit and 64-bit ELF executables. Covers header
-and section parsing, symbol and relocation inspection, binary hardening
-checks, entropy profiling, and IOC extraction.
+**[Delta_OTA](https://github.com/DaivyaPatel/Delta_OTA)**
 
-#### [STM32F407 Timer](https://github.com/DaivyaPatel/STM32F407_Timer) &nbsp; `C` `ARM`
+<samp>Fault-tolerant delta updates and self-healing boot system.</samp>
 
-Register-level TIM3 input capture for PWM frequency and duty cycle
-measurement. Includes a Windows-native timer simulation model and
-unit test suite.
+Streaming differential firmware updates for ESP32/ESP32-S3, reconstructing
+compact `SDELTA` patches within a ≤16 KB RAM budget. Dual-sector flash
+journaling, power-loss-safe resumption, automatic rollback and post-rollback
+coredump symbolication.
 
-#### [STM32F407 USART2](https://github.com/DaivyaPatel/-USART2-buffered-transmit-driver) &nbsp; `C` `ARM`
+<br>
 
-Interrupt-driven serial transmission using a ring buffer, with a
-host-native CMake test harness.
+**[ELF Binary Analyzer](https://github.com/DaivyaPatel/ELF-Binary-Analyzer)**
 
-#### [AXIOM](https://github.com/DaivyaPatel/Axiom) &nbsp; `C++20` `Concurrency`
+<samp>Static analysis of ELF32 and ELF64 executables.</samp>
 
-Low-latency central limit order book built around a cache-line-aligned,
-lock-free SPSC ring buffer. Price-time priority matching benchmarked
-at 8.2M+ orders/sec (~122 ns/order). Includes a Lorenz/RK4 market
-simulator, FIX 4.2 gateway, and live WebSocket trade feed.
+Header and section parsing, symbol and relocation inspection, binary
+hardening checks, entropy profiling and IOC extraction.
+
+<br>
+
+**[STM32F407 Timer](https://github.com/DaivyaPatel/STM32F407_Timer)**
+
+<samp>Register-level PWM input capture.</samp>
+
+TIM3 input capture for frequency and duty cycle measurement, accompanied
+by a Windows-native timer simulation model and unit test suite.
+
+<br>
+
+**[STM32F407 USART2](https://github.com/DaivyaPatel/-USART2-buffered-transmit-driver)**
+
+<samp>Buffered interrupt-driven serial transmission.</samp>
+
+Ring-buffered USART2 transmission with a host-native CMake test harness.
+
+<br>
+
+**[AXIOM](https://github.com/DaivyaPatel/Axiom)**
+
+<samp>Lock-free order matching engine.</samp>
+
+Cache-line-aligned SPSC ring buffer, price-time priority matching and
+8.2M+ orders/sec throughput. Includes a Lorenz/RK4 market simulator,
+FIX 4.2 gateway and live WebSocket trade feed.
