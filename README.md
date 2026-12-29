@@ -1,47 +1,47 @@
 <img align="right" src="./bonsai.png" width="125" alt="Bonsai" />
 
-### <samp>hey, I'm Daivya, some info abt me;</samp>
+### <code>hey, I'm Daivya, some info abt me;</code>
 
-<samp>
+<code>
 - Computer Science student interested in embedded systems, firmware, and register-level programming<br>
 - Team Captain at DJS Phoenix, the official drone team of DJSCE, Mumbai<br>
 - Currently building a regression testing framework for ARM Cortex-M firmware<br>
 - Learning my way around FreeRTOS, embedded Linux, and OS internals
-</samp>
+</code>
 
 <br clear="right">
 
-## <samp>Achievements</samp>
+## <code>Achievements</code>
 
-<samp>
+<code>
 - <b>BAH 2026, ISRO</b> : Won among ~15,000 teams with IFNet GC, a model we developed to reconstruct missing satellite imagery through frame interpolation<br>
 - <b>MIT iQuHACK 2026 : Superquantum Challenge</b> - Placed 14th globally out of 60+ teams with Entangled Pentad, working on reducing T-gate counts across 11 quantum circuits
-</samp>
+</code>
 
-## <samp>Featured Projects</samp>
+## <code>Featured Projects</code>
 
-<samp> - <a href="https://github.com/DaivyaPatel/Firmware_Observatory"> Firmware Observatory</a> : Analyzes ARM Cortex-M firmware and tests for behavioral regressions using Ghidra, CMSIS-SVD, and Renode </samp>
+<code> - <a href="https://github.com/DaivyaPatel/Firmware_Observatory"> Firmware Observatory</a> : Analyzes ARM Cortex-M firmware and tests for behavioral regressions using Ghidra, CMSIS-SVD, and Renode </code>
 
-<samp> - <a href="https://github.com/DaivyaPatel/Delta_OTA"> Delta_OTA</a> : A delta firmware updater for ESP32 that runs within 16 KB of RAM, survives power interruptions, and automatically rolls back failed updates </samp>
+<code> - <a href="https://github.com/DaivyaPatel/Delta_OTA"> Delta_OTA</a> : A delta firmware updater for ESP32 that runs within 16 KB of RAM, survives power interruptions, and automatically rolls back failed updates </code>
 
-<samp> - <a href="https://github.com/DaivyaPatel/USART2-buffered-transmit-driver"> STM32F407 USART2</a> : A register-level USART2 driver written in C, with interrupt-driven transmission, a ring buffer, and a native CMake test suite </samp>
+<code> - <a href="https://github.com/DaivyaPatel/USART2-buffered-transmit-driver"> STM32F407 USART2</a> : A register-level USART2 driver written in C, with interrupt-driven transmission, a ring buffer, and a native CMake test suite </code>
 
-<samp> - <a href="https://github.com/DaivyaPatel/STM32F407_Timer"> STM32F407 Timer</a> : Measures PWM frequency and duty cycle using TIM3 input capture, tested against a software timer model across 23 scenarios </samp>
+<code> - <a href="https://github.com/DaivyaPatel/STM32F407_Timer"> STM32F407 Timer</a> : Measures PWM frequency and duty cycle using TIM3 input capture, tested against a software timer model across 23 scenarios </code>
 
-<samp> - <a href="https://github.com/DaivyaPatel/ELF-Binary-Analyzer"> ELF Binary Analyzer</a> : A static analysis tool for inspecting ELF binaries, their sections, symbols, relocations, and security mitigations </samp>
+<code> - <a href="https://github.com/DaivyaPatel/ELF-Binary-Analyzer"> ELF Binary Analyzer</a> : A static analysis tool for inspecting ELF binaries, their sections, symbols, relocations, and security mitigations </code>
 
-<samp> - <a href="https://github.com/DaivyaPatel/Axiom"> AXIOM</a> : A C++20 order matching engine built around a lock-free SPSC ring buffer, benchmarked at 8.2M+ orders per second </samp>
+<code> - <a href="https://github.com/DaivyaPatel/Axiom"> AXIOM</a> : A C++20 order matching engine built around a lock-free SPSC ring buffer, benchmarked at 8.2M+ orders per second </code>
 
-## <samp>Technical Skills</samp>
+## <code>Technical Skills</code>
 
-<samp>
+<code>
 - <b>Languages:</b> C, C++, Python<br>
 - <b>Embedded:</b> STM32F407, ESP32, CMSIS, ESP-IDF, interrupts and timers<br>
 - <b>Systems:</b> Lock-free data structures, ring buffers, cache optimization, low-latency programming<br>
 - <b>Protocols:</b> UART/USART, MAVLink, FIX 4.2, WebSockets<br>
 - <b>Tools:</b> CMake, CTest, GCC/MinGW, Git, Docker
-</samp>
+</code>
 
 ---
 
-<samp>[0] main &nbsp; │ &nbsp; zyphorix@github:~$ ▋ &nbsp; │ &nbsp; UTF-8 &nbsp; │ &nbsp; zsh</samp>
+<code>[0] main &nbsp; │ &nbsp; zyphorix@github:~$ ▋ &nbsp; │ &nbsp; UTF-8 &nbsp; │ &nbsp; zsh</code>
