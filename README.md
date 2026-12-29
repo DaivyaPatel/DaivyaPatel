@@ -8,7 +8,6 @@
 <li><samp>Ask me about: embedded systems, firmware</samp></li>
 </ul>
 
-<br>
 
 ## <samp>Featured Projects</samp>
 
@@ -42,7 +41,6 @@
 <li><samp>Low-latency C++20 Central Limit Order Book built around a custom cache-line-aligned, lock-free SPSC ring buffer (std::atomic, zero mutexes) and price-time priority matching, benchmarked at 8.2M+ orders/sec (~122 ns/order). Includes a Lorenz/RK4 chaos-driven market simulator, a FIX 4.2 protocol gateway, and a live WebSocket trade feed.</samp></li>
 </ul>
 
-<br>
 
 ---
 
