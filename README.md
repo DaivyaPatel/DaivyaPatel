@@ -9,50 +9,61 @@
 <tr>
 <td>
 
+<br>
 
+<samp>I'm Daivya, here's some info about me;</samp>
 
-    
-I'm Daivya, here's some info about me;
-
-- Computer Science student, focused on embedded systems, firmware, and register-level programming
-- I'm currently working on: Binary-level hardware behavior recovery and regression testing
-- I'm currently learning: RTOS (FreeRTOS), embedded Linux, and OS internals
-- Languages & tools: C, C++, Python
-- Ask me about: embedded systems, firmware
-- Reach me at: daivyapatel220@gmail.com
+<ul>
+<li><samp>Computer Science student, focused on embedded systems, firmware, and register-level programming</samp></li>
+<li><samp>I'm currently working on: Binary-level hardware behavior recovery and regression testing</samp></li>
+<li><samp>I'm currently learning: RTOS (FreeRTOS), embedded Linux, and OS internals</samp></li>
+<li><samp>Languages & tools: C, C++, Python</samp></li>
+<li><samp>Ask me about: embedded systems, firmware</samp></li>
+<li><samp>Reach me at: <a href="mailto:daivyapatel220@gmail.com">daivyapatel220@gmail.com</a></samp></li>
+</ul>
 
 ---
 
-### Featured Projects
+### <samp>Featured Projects</samp>
 
-**Delta_OTA - Fault-Tolerant Delta OTA & Self-Healing Boot System**
+<b><samp>Delta_OTA - Fault-Tolerant Delta OTA & Self-Healing Boot System</samp></b>
 
-- Streaming differential firmware update and recovery architecture for ESP32/ESP32-S3 that reconstructs compact `SDELTA` patches within a ≤16 KB RAM budget. Combines a dual-sector ping-pong flash journal for power-loss-safe resumption, a custom 2nd-stage bootloader with 3-strike automatic rollback, and post-rollback coredump extraction with `addr2line` symbolication.
+<ul>
+<li><samp>Streaming differential firmware update and recovery architecture for ESP32/ESP32-S3 that reconstructs compact SDELTA patches within a ≤16 KB RAM budget. Combines a dual-sector ping-pong flash journal for power-loss-safe resumption, a custom 2nd-stage bootloader with 3-strike automatic rollback, and post-rollback coredump extraction with addr2line symbolication.</samp></li>
+</ul>
 
-**ELF Binary Analyzer**
+<b><samp>ELF Binary Analyzer</samp></b>
 
-- Analysis toolkit for 32-bit and 64-bit ELF executables, covering header and section parsing, symbol and relocation inspection, binary hardening checks (`checksec`), entropy profiling, and IOC extraction.
+<ul>
+<li><samp>Analysis toolkit for 32-bit and 64-bit ELF executables, covering header and section parsing, symbol and relocation inspection, binary hardening checks (checksec), entropy profiling, and IOC extraction.</samp></li>
+</ul>
 
-**STM32F407 Timer - PWM Capture**
+<b><samp>STM32F407 Timer - PWM Capture</samp></b>
 
-- Register-level Embedded C firmware for STM32F407 TIM3 input capture to measure PWM frequency and duty cycle, paired with a Windows-native timer simulation model and unit test suite.
+<ul>
+<li><samp>Register-level Embedded C firmware for STM32F407 TIM3 input capture to measure PWM frequency and duty cycle, paired with a Windows-native timer simulation model and unit test suite.</samp></li>
+</ul>
 
-**STM32F407 USART2 - Buffered Interrupt-Driven TX Driver**
+<b><samp>STM32F407 USART2 - Buffered Interrupt-Driven TX Driver</samp></b>
 
-- Embedded C serial driver for STM32F407 USART2 featuring ring-buffered, interrupt-driven transmission and a host-native CMake test harness.
+<ul>
+<li><samp>Embedded C serial driver for STM32F407 USART2 featuring ring-buffered, interrupt-driven transmission and a host-native CMake test harness.</samp></li>
+</ul>
 
-**AXIOM - Lock-Free Order Matching Engine**
+<b><samp>AXIOM - Lock-Free Order Matching Engine</samp></b>
 
-- Low-latency C++20 Central Limit Order Book built around a custom cache-line-aligned, lock-free SPSC ring buffer (`std::atomic`, zero mutexes) and price-time priority matching, benchmarked at 8.2M+ orders/sec (~122 ns/order). Includes a Lorenz/RK4 chaos-driven market simulator, a FIX 4.2 protocol gateway, and a live WebSocket trade feed.
+<ul>
+<li><samp>Low-latency C++20 Central Limit Order Book built around a custom cache-line-aligned, lock-free SPSC ring buffer (std::atomic, zero mutexes) and price-time priority matching, benchmarked at 8.2M+ orders/sec (~122 ns/order). Includes a Lorenz/RK4 chaos-driven market simulator, a FIX 4.2 protocol gateway, and a live WebSocket trade feed.</samp></li>
+</ul>
 
-
+<br>
 
 </td>
 </tr>
 <tr>
 <td>
 
-<samp> [0] main &nbsp; │ &nbsp; daivya@linux:~$ ▋ &nbsp; │ &nbsp; UTF-8 &nbsp; │ &nbsp; zsh </samp>
+<samp>[0] main &nbsp; │ &nbsp; daivya@linux:~$ ▋ &nbsp; │ &nbsp; UTF-8 &nbsp; │ &nbsp; zsh</samp>
 
 </td>
 </tr>
