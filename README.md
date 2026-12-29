@@ -9,7 +9,7 @@
 
 <br clear="right">
 
-## Achievements
+###### Achievements
 
 \- **BAH 2026, ISRO** : Won among ~15,000 teams with IFNet GC, a model we developed to reconstruct missing satellite imagery through frame interpolation<br>
 \- **MIT iQuHACK 2026 : Superquantum Challenge** - Placed 14th globally out of 60+ teams with Entangled Pentad, working on reducing T-gate counts across 11 quantum circuits
