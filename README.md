@@ -68,7 +68,6 @@
 
 <ul>
 <li><samp><b>Languages:</b> C, C++, Python</samp></li>
-<li><samp><b>Platforms:</b> Linux, Windows</samp></li>
 <li><samp><b>Embedded:</b> CMSIS, STM32F407, ESP32, ESP-IDF, ISR and timer design</samp></li>
 <li><samp><b>Systems:</b> Lock-free data structures, SPSC ring buffers, cache-line optimization, low-latency design</samp></li>
 <li><samp><b>Protocols & Networking:</b> UART/USART, MAVLink, FIX 4.2, WebSockets, HTTPS</samp></li>
