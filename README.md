@@ -4,7 +4,7 @@
 
 <ul>
 <li><samp>Computer Science student, focused on embedded systems, firmware, and register-level programming</samp></li>
-<li><samp>Team Captain at DJS Phoenix, the official drone team of DJSCE</samp></li>
+<li><samp>Team Captain at DJS Phoenix, the official drone team of DJSCE, Mumbai</samp></li>
 <li><samp>I'm currently working on: Binary-level hardware behavior recovery and regression testing</samp></li>
 <li><samp>I'm currently learning: RTOS (FreeRTOS), embedded Linux, and OS internals</samp></li>
 <li><samp>Ask me about: Embedded systems, firmware, and low-level programming</samp></li>
