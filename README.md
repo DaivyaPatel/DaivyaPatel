@@ -14,7 +14,7 @@ $\mathrm{-\ Learning\ my\ way\ around\ FreeRTOS,}$ $\mathrm{embedded\ Linux,\ an
 ### $\Large\mathbf{Achievements}$
 
 $\mathrm{-\ }\mathbf{BAH\ 2026,\ ISRO}$ $\mathrm{:\ Won\ among\ {\sim}15{,}000\ teams\ with\ IFNet\ GC,}$ $\mathrm{a\ model\ we\ developed\ to\ reconstruct}$ $\mathrm{missing\ satellite\ imagery\ through}$ $\mathrm{frame\ interpolation}$<br>
-$\mathrm{-\ }\mathbf{MIT\ iQuHACK\ 2026\ ,\ Superquantum\ Challenge}$ $\mathrm{:\ Placed\ 14th\ globally\ out\ of\ 60{+}\ teams}$ $\mathrm{with\ Entangled\ Pentad,\ working\ on}$ $\mathrm{reducing\ T\text{-}gate\ counts\ across\ 11}$ $\mathrm{quantum\ circuits}$
+$\mathrm{-\ }\mathbf{MIT\ iQuHACK\ 2026,\ Superquantum\ Challenge}$ $\mathrm{:\ Placed\ 14th\ globally\ out\ of\ 60{+}\ teams}$ $\mathrm{with\ Entangled\ Pentad,\ working\ on}$ $\mathrm{reducing\ T\text{-}gate\ counts\ across\ 11}$ $\mathrm{quantum\ circuits}$
 
 ---
 
